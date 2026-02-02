@@ -1,0 +1,29 @@
+{
+  "name": "sqlite-skill",
+  "version": "1.0.0",
+  "description": "SQLite database operations for OpenClaw/Clawd agents",
+  "main": "sqlite.js",
+  "bin": {
+    "sqlite": "./sqlite.js"
+  },
+  "scripts": {
+    "test": "node sqlite.js help"
+  },
+  "keywords": [
+    "openclaw",
+    "clawd",
+    "agent-skill",
+    "sqlite",
+    "database",
+    "ai-tools"
+  ],
+  "author": "SecureSkills",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SecureSkills-io/sqlite-skill.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
